@@ -8,7 +8,7 @@ function buildValidEvent() {
     eventId: "a1b2c3d4-e5f6-4789-9012-3456789abcde",
     eventTime: "2026-05-08T14:00:00-03:00",
     sensorNodeId: "b2c3d4e5-e5f6-4789-9012-3456789abcde",
-    partnerName: "Gabriel Tecnologia",
+    partnerName: "Empresa Exemplo Ltda",
     latitude: -22.9528,
     longitude: -43.2076,
     evidenceUrl: "https://example.test/crop.jpg",
